@@ -47,6 +47,7 @@ end
 vim.lsp.config('pyright', {on_attach=on_attach})
 vim.lsp.config('arduino_language_server', {on_attach=on_attach})
 vim.lsp.config('jdtls', {on_attach=on_attach})
+vim.lsp.config('clangd', {on_attach=on_attach})
 --vim.lsp.enable('jdtls')
 
 

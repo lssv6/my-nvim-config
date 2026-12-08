@@ -17,6 +17,9 @@ return {
     "williamboman/mason.nvim",
     "williamboman/mason-lspconfig.nvim",
 
+    "normen/vim-pio",
+    "coddingtonbear/neomake-platformio",
+
     -- Nvim completation engine
     {"hrsh7th/nvim-cmp", config = function() require("config.nvim-cmp") end},
 
